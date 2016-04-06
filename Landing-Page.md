@@ -5,6 +5,7 @@ The landing page comprises 3 files:
 * index.js, uses the web3.js ethereum library to make requests to the republickey smart contract on the blockchain
 * index.php, I don't know how php works, but I think you can use it to grab stuff from databases, so I think that's what we'll use.
 <br><br>
+
 A basic overview of how it'll work:
 * A user navigates to the URL.
 * On page load, index.js uses the web3 library to compose a request to the smart contract, asking for the hash of the incumbent proposal document, and passes it to the user's ethereum wallet.
