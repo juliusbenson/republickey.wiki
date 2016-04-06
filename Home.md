@@ -5,11 +5,11 @@ Republickey is a blockchain-based voting system for democratic version control o
 If you're interested in collaborating, feel free to shoot me a message.
 
 To begin with, our project comprises 3 general parts:
-The landing page (frontend UI)
-The smart contract (business logic)
-The proposals database (backend server)
-
+<br>The landing page (frontend UI)
+<br>The smart contract (business logic)
+<br>The proposals database (backend server)
+<br><br>
 Once these components are completed, we may move on to more features:
-Voting UI, for browsing and voting for delegates and proposals
-Admin UI, for adding and removing voters
-Wiki UI, for providing cohesion between pages that are voted upon independently from one another
+<br>Voting UI, for browsing and voting for delegates and proposals
+<br>Admin UI, for adding and removing voters
+<br>Wiki UI, for providing cohesion between pages that are voted upon independently from one another
