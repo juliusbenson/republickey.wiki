@@ -1,4 +1,4 @@
-The user visits the landing page, accessible at some URL, to see the current version of the page associated with that URL.
+The user visits the landing page, accessible at some URL, to see the current version of the page (the incumbent proposal) associated with that URL.
 <br><br>
 The landing page comprises 3 files:
 * index.html, simply containing a div and references to javascript and php files
